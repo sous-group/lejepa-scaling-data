@@ -1,0 +1,143 @@
+{
+  "host": "node_name",
+  "vaapi": {
+    "host": "node_name",
+    "device": "/dev/dri/renderD128",
+    "slurm_job_id": "50179",
+    "rocr_visible_devices": "0",
+    "pyav": "18.1.0",
+    "pyav_hwdevices": [
+      "cuda",
+      "qsv",
+      "drm",
+      "amf"
+    ],
+    "va_version": "1.16",
+    "vendor": "Mesa Gallium driver 26.0.0-devel for AMD Instinct MI355X (radeonsi, gfx940, LLVM 20.1.8, DRM 3.64, 6.8.0-65-generic)",
+    "capabilities": {
+      "VAProfileH264ConstrainedBaseline": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileH264Main": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileH264High": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileHEVCMain": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileHEVCMain10": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileJPEGBaseline": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileVP9Profile0": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileVP9Profile2": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileAV1Profile0": [
+        "VAEntrypointVLD"
+      ],
+      "VAProfileNone": [
+        "VAEntrypointVideoProc"
+      ]
+    },
+    "h264_encode_available": false
+  },
+  "kernel": {
+    "decode": {
+      "query_errno": 0,
+      "codecs": {
+        "mpeg2": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "mpeg4": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "vc1": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "h264": {
+          "valid": 1,
+          "max_width": 4096,
+          "max_height": 4096
+        },
+        "hevc": {
+          "valid": 1,
+          "max_width": 8192,
+          "max_height": 4352
+        },
+        "jpeg": {
+          "valid": 1,
+          "max_width": 16384,
+          "max_height": 16384
+        },
+        "vp9": {
+          "valid": 1,
+          "max_width": 8192,
+          "max_height": 4352
+        },
+        "av1": {
+          "valid": 1,
+          "max_width": 8192,
+          "max_height": 4352
+        }
+      }
+    },
+    "encode": {
+      "query_errno": 0,
+      "codecs": {
+        "mpeg2": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "mpeg4": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "vc1": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "h264": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "hevc": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "jpeg": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "vp9": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        },
+        "av1": {
+          "valid": 0,
+          "max_width": 0,
+          "max_height": 0
+        }
+      }
+    }
+  }
+}

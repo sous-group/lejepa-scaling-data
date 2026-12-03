@@ -1,0 +1,4903 @@
+{
+  "host": "node_name",
+  "job_id": "50178",
+  "scope": "single CPU converter, preloaded sources, unchanged production decode/resample/resize/audits",
+  "quality_reference": "uncompressed input to the encoder; aggregate Y-plane PSNR",
+  "pyav_version": "18.1.0",
+  "source_manifest": [
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-000.mp4",
+      "bytes": 892861,
+      "sha256": "3ec2dda21a1a5711ebf87ab0fba9f06b1b0dd687771b8b45b738e4b0d8393099"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-001.mp4",
+      "bytes": 50964,
+      "sha256": "b36690f7e39a95d9b4db354cedc6ca4bd8df1d9e8edb3f22ed828afc31196048"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-002.mp4",
+      "bytes": 281612,
+      "sha256": "d656efc5257d90e912953cfeeae4373a052ce221ea80e870edd14742f5d07379"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-003.mp4",
+      "bytes": 211365,
+      "sha256": "5ed67503679d81733b60d2111eff3e79953a6911a19d5d1e8a6076288c91f0d4"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-004.mp4",
+      "bytes": 573424,
+      "sha256": "2c8c41c885e1af6e9092ca88e1040d74bd04b8cd05f7191ce01d8d25a9627f22"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-005.mp4",
+      "bytes": 143565,
+      "sha256": "2e6f108b552cf19be00fb3e848dfffaebd0b459ef83de1f1d92e04e55e66aa3a"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-006.mp4",
+      "bytes": 92528,
+      "sha256": "138ab67fbb6ae6d876f86bcdff2bea538e827515360bbb002d9e8202f0099106"
+    },
+    {
+      "path": "/path/to/your/levjepa-lance/test/gpu/samples/bvd-007.mp4",
+      "bytes": 157223,
+      "sha256": "327ae45e3f0102948183556c174c2358964a846fb85c307c7a19af3d97645694"
+    }
+  ],
+  "code_sha256": {
+    "/path/to/your/levjepa-lance/test/gpu/benchmark_presets.py": "259d1cfad097314dba8cd47fc4cf94b3b345357b77f50818f45cfcd91d5e8870",
+    "/path/to/your/levjepa-lance/scripts/build_bvd_video_lance.py": "99ddfff725ee8235c5dc0a82a69c5861530547b5fbcb822ea707d8d7633ff7c5",
+    "/path/to/your/levjepa-lance/scripts/indexed_h264.py": "f9c06d2fecb9b3271c76fd85a03daa779d9d6187d05a734b7834bf63497567e0",
+    "/path/to/your/levjepa-lance/test/gpu/benchmark.py": "df9fabb59b7020511a22c6b1e3e8479fe36421f4eae87a170c75874980ec8ba1"
+  },
+  "runs": [
+    {
+      "backend": "cpu",
+      "repeat": 0,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3964615,
+      "conversion_seconds": 5.12474253308028,
+      "local_end_to_end_seconds": 5.136970809660852,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 5.54929,
+      "peak_rss_kib_process_lifetime": 474552,
+      "timings": {
+        "source_decode_seconds": 0.4673230228945613,
+        "resize_rgb_seconds": 0.47131847497075796,
+        "encode_seconds": 3.640898048877716,
+        "index_seconds": 0.027761921286582947,
+        "encode_audit_seconds": 0.4150629546493292,
+        "local_lance_write_readback_seconds": 0.012228276580572128
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3964615,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3964615,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3978130,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 413735
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 492187
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 337206
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 133823
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 576094
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 297244
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 308856
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 366495
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 371057
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 219998
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 147756
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 300164
+        }
+      ],
+      "recipe": "medium:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 0,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3970421,
+      "conversion_seconds": 4.724952484481037,
+      "local_end_to_end_seconds": 4.737245707772672,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 5.151473999999999,
+      "peak_rss_kib_process_lifetime": 483764,
+      "timings": {
+        "source_decode_seconds": 0.47186843678355217,
+        "resize_rgb_seconds": 0.47319973167032003,
+        "encode_seconds": 3.2340841060504317,
+        "index_seconds": 0.026342964731156826,
+        "encode_audit_seconds": 0.4114018678665161,
+        "local_lance_write_readback_seconds": 0.012293223291635513
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3970421,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3970421,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3983935,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 414447
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 492692
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 337123
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 133798
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 577033
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 297001
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 308702
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 368422
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 372852
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 220247
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 147892
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 300212
+        }
+      ],
+      "recipe": "fast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 0,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3922033,
+      "conversion_seconds": 3.5196996582672,
+      "local_end_to_end_seconds": 3.531926302239299,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.9439989999999994,
+      "peak_rss_kib_process_lifetime": 483764,
+      "timings": {
+        "source_decode_seconds": 0.4663454666733742,
+        "resize_rgb_seconds": 0.4727717563509941,
+        "encode_seconds": 2.037627669982612,
+        "index_seconds": 0.02658055815845728,
+        "encode_audit_seconds": 0.4101500017568469,
+        "local_lance_write_readback_seconds": 0.012226643972098827
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3922033,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3922033,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3935547,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 406198
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 485906
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332959
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 131989
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 575321
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 292485
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 303042
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 365233
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 369884
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 219870
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 145337
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 293809
+        }
+      ],
+      "recipe": "faster:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 0,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3930763,
+      "conversion_seconds": 2.9035681383684278,
+      "local_end_to_end_seconds": 2.916693726554513,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.3251010000000005,
+      "peak_rss_kib_process_lifetime": 483764,
+      "timings": {
+        "source_decode_seconds": 0.4671338954940438,
+        "resize_rgb_seconds": 0.47298113629221916,
+        "encode_seconds": 1.4323772499337792,
+        "index_seconds": 0.026495453901588917,
+        "encode_audit_seconds": 0.3984808959066868,
+        "local_lance_write_readback_seconds": 0.013125588186085224
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3930763,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3930763,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3944278,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 409570
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 488814
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 334284
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 130853
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 582745
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 298257
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 302796
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 360452
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 360742
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 218544
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 145116
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 298590
+        }
+      ],
+      "recipe": "veryfast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 0,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 5404645,
+      "conversion_seconds": 2.6148408073931932,
+      "local_end_to_end_seconds": 2.631151592358947,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.039371,
+      "peak_rss_kib_process_lifetime": 483764,
+      "timings": {
+        "source_decode_seconds": 0.46733328979462385,
+        "resize_rgb_seconds": 0.471642485819757,
+        "encode_seconds": 1.0582343405112624,
+        "index_seconds": 0.02692268881946802,
+        "encode_audit_seconds": 0.4819880938157439,
+        "local_lance_write_readback_seconds": 0.016310784965753555
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 5404645,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 5404645,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 5418160,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 540392
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 601707
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 423431
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 210327
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 786568
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 408923
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 453241
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 563413
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 520229
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 276957
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 207291
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 412166
+        }
+      ],
+      "recipe": "superfast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 0,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 4397851,
+      "conversion_seconds": 3.0034577138721943,
+      "local_end_to_end_seconds": 3.0157442167401314,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.425077999999999,
+      "peak_rss_kib_process_lifetime": 486020,
+      "timings": {
+        "source_decode_seconds": 0.4671834520995617,
+        "resize_rgb_seconds": 0.4750653989613056,
+        "encode_seconds": 1.493016871623695,
+        "index_seconds": 0.028035898692905903,
+        "encode_audit_seconds": 0.4309710720553994,
+        "local_lance_write_readback_seconds": 0.012286502867937088
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 4397851,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 4397851,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 4411365,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 462828
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 551098
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 374365
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 145604
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 647433
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332406
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 337927
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 402054
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 403432
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 244638
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 163194
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332872
+        }
+      ],
+      "recipe": "veryfast:22",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 1,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3964615,
+      "conversion_seconds": 5.1470525013282895,
+      "local_end_to_end_seconds": 5.1607950264588,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 5.5770450000000045,
+      "peak_rss_kib_process_lifetime": 487756,
+      "timings": {
+        "source_decode_seconds": 0.469793283380568,
+        "resize_rgb_seconds": 0.4746704325079918,
+        "encode_seconds": 3.6520530125126243,
+        "index_seconds": 0.02660614252090454,
+        "encode_audit_seconds": 0.415619601495564,
+        "local_lance_write_readback_seconds": 0.01374252513051033
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3964615,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3964615,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3978130,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 413735
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 492187
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 337206
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 133823
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 576094
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 297244
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 308856
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 366495
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 371057
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 219998
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 147756
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 300164
+        }
+      ],
+      "recipe": "medium:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 1,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 4397851,
+      "conversion_seconds": 2.9992477372288704,
+      "local_end_to_end_seconds": 3.0130528835579753,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.420445000000006,
+      "peak_rss_kib_process_lifetime": 487756,
+      "timings": {
+        "source_decode_seconds": 0.46722224447876215,
+        "resize_rgb_seconds": 0.47193222120404243,
+        "encode_seconds": 1.4912954857572913,
+        "index_seconds": 0.028045780956745148,
+        "encode_audit_seconds": 0.43151573836803436,
+        "local_lance_write_readback_seconds": 0.0138051463291049
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 4397851,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 4397851,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 4411366,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 462828
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 551098
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 374365
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 145604
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 647433
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332406
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 337927
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 402054
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 403432
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 244638
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 163194
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332872
+        }
+      ],
+      "recipe": "veryfast:22",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 1,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 5404645,
+      "conversion_seconds": 2.6213692855089903,
+      "local_end_to_end_seconds": 2.6358523378148675,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.043072000000004,
+      "peak_rss_kib_process_lifetime": 487756,
+      "timings": {
+        "source_decode_seconds": 0.4690546402707696,
+        "resize_rgb_seconds": 0.4740141062065959,
+        "encode_seconds": 1.0597206307575107,
+        "index_seconds": 0.02696129959076643,
+        "encode_audit_seconds": 0.48274343367666006,
+        "local_lance_write_readback_seconds": 0.014483052305877209
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 5404645,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 5404645,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 5418160,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 540392
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 601707
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 423431
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 210327
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 786568
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 408923
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 453241
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 563413
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 520229
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 276957
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 207291
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 412166
+        }
+      ],
+      "recipe": "superfast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 1,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3930763,
+      "conversion_seconds": 2.912770563736558,
+      "local_end_to_end_seconds": 2.9262836081907153,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.3345590000000023,
+      "peak_rss_kib_process_lifetime": 488680,
+      "timings": {
+        "source_decode_seconds": 0.46788015216588974,
+        "resize_rgb_seconds": 0.472371899522841,
+        "encode_seconds": 1.4388439692556858,
+        "index_seconds": 0.026734945364296436,
+        "encode_audit_seconds": 0.3984589222818613,
+        "local_lance_write_readback_seconds": 0.013513044454157352
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3930763,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3930763,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3944278,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 409570
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 488814
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 334284
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 130853
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 582745
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 298257
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 302796
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 360452
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 360742
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 218544
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 145116
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 298590
+        }
+      ],
+      "recipe": "veryfast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 1,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3922033,
+      "conversion_seconds": 3.5177446575835347,
+      "local_end_to_end_seconds": 3.5323390448465943,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.940998000000002,
+      "peak_rss_kib_process_lifetime": 488680,
+      "timings": {
+        "source_decode_seconds": 0.4677706202492118,
+        "resize_rgb_seconds": 0.47227375861257315,
+        "encode_seconds": 2.0327667696401477,
+        "index_seconds": 0.026611724868416786,
+        "encode_audit_seconds": 0.41025940515100956,
+        "local_lance_write_readback_seconds": 0.014594387263059616
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3922033,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3922033,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3935547,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 406198
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 485906
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332959
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 131989
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 575321
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 292485
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 303042
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 365233
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 369884
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 219870
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 145337
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 293809
+        }
+      ],
+      "recipe": "faster:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 1,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3970421,
+      "conversion_seconds": 4.721029402688146,
+      "local_end_to_end_seconds": 4.734370270743966,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 5.144664999999999,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.46846018731594086,
+        "resize_rgb_seconds": 0.47508657071739435,
+        "encode_seconds": 3.232155280187726,
+        "index_seconds": 0.026217466220259666,
+        "encode_audit_seconds": 0.4116375409066677,
+        "local_lance_write_readback_seconds": 0.013340868055820465
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3970421,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3970421,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3983936,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 414447
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 492692
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 337123
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 133798
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 577033
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 297001
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 308702
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 368422
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 372852
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 220247
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 147892
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 300212
+        }
+      ],
+      "recipe": "fast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 2,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3922033,
+      "conversion_seconds": 3.514585959725082,
+      "local_end_to_end_seconds": 3.5260463869199157,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.934586000000003,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.46651893854141235,
+        "resize_rgb_seconds": 0.4705684734508395,
+        "encode_seconds": 2.0362204955890775,
+        "index_seconds": 0.026719623245298862,
+        "encode_audit_seconds": 0.40939287934452295,
+        "local_lance_write_readback_seconds": 0.011460427194833755
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3922033,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3922033,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3935548,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 406198
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 485906
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332959
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 131989
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 575321
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 292485
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 303042
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 365233
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 369884
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 219870
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 145337
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 293809
+        }
+      ],
+      "recipe": "faster:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 2,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3930763,
+      "conversion_seconds": 2.8998857848346233,
+      "local_end_to_end_seconds": 2.912369160912931,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.3203830000000085,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.46515050902962685,
+        "resize_rgb_seconds": 0.4714167285710573,
+        "encode_seconds": 1.433516951277852,
+        "index_seconds": 0.02654903009533882,
+        "encode_audit_seconds": 0.39739354234188795,
+        "local_lance_write_readback_seconds": 0.012483376078307629
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3930763,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3930763,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3944277,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 409570
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 488814
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 334284
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 130853
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 582745
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 298257
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 302796
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 360452
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 360742
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 218544
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 145116
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 298590
+        }
+      ],
+      "recipe": "veryfast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 2,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 5404645,
+      "conversion_seconds": 2.616516654379666,
+      "local_end_to_end_seconds": 2.6308617629110813,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.035550999999998,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.46622846461832523,
+        "resize_rgb_seconds": 0.47128755040466785,
+        "encode_seconds": 1.060748752206564,
+        "index_seconds": 0.026612124405801296,
+        "encode_audit_seconds": 0.4840265857055783,
+        "local_lance_write_readback_seconds": 0.014345108531415462
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 5404645,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 5404645,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 5418160,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 540392
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 601707
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 423431
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 210327
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 786568
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 408923
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 453241
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 563413
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 520229
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 276957
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 207291
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 412166
+        }
+      ],
+      "recipe": "superfast:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 2,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 4397851,
+      "conversion_seconds": 2.9841358214616776,
+      "local_end_to_end_seconds": 2.9977361345663667,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 3.402317999999992,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.4652437502518296,
+        "resize_rgb_seconds": 0.4700438752770424,
+        "encode_seconds": 1.4839143166318536,
+        "index_seconds": 0.028123595751821995,
+        "encode_audit_seconds": 0.4316122243180871,
+        "local_lance_write_readback_seconds": 0.013600313104689121
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 4397851,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 4397851,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 4411366,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 462828
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 551098
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 374365
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 145604
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 647433
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332406
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 337927
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 402054
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 403432
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 244638
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 163194
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 332872
+        }
+      ],
+      "recipe": "veryfast:22",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 2,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3965145,
+      "conversion_seconds": 5.120505315251648,
+      "local_end_to_end_seconds": 5.132701074704528,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 5.548971999999994,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.4684610003605485,
+        "resize_rgb_seconds": 0.4731833152472973,
+        "encode_seconds": 3.643436059355736,
+        "index_seconds": 0.026576651260256767,
+        "encode_audit_seconds": 0.41693043429404497,
+        "local_lance_write_readback_seconds": 0.012195759452879429
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3965145,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3965145,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3978659,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 413735
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 492187
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 337206
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 133823
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 576094
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 297465
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 308856
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 366495
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 371057
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 219998
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 148065
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 300164
+        }
+      ],
+      "recipe": "medium:23",
+      "temporal_and_row_contract_equal": true
+    },
+    {
+      "backend": "cpu",
+      "repeat": 2,
+      "sources": 8,
+      "rows": 12,
+      "source_decoded_frames": 2273,
+      "output_frames": 612,
+      "source_video_seconds": 75.84243333333333,
+      "payload_bytes": 3970421,
+      "conversion_seconds": 4.717006962746382,
+      "local_end_to_end_seconds": 4.729009344242513,
+      "shared_end_to_end_seconds": null,
+      "process_cpu_seconds": 5.141000000000002,
+      "peak_rss_kib_process_lifetime": 490496,
+      "timings": {
+        "source_decode_seconds": 0.4684720207005739,
+        "resize_rgb_seconds": 0.47217695973813534,
+        "encode_seconds": 3.23208552505821,
+        "index_seconds": 0.02631658874452114,
+        "encode_audit_seconds": 0.41159169375896454,
+        "local_lance_write_readback_seconds": 0.01200238149613142
+      },
+      "local_audit": {
+        "rows": 12,
+        "payload_bytes": 3970421,
+        "blob_sha256_verified_rows": 12,
+        "blob_sha256_verified_bytes": 3970421,
+        "blob_decoded_rows": 12,
+        "indexed_range_verified_rows": 12,
+        "lance_filesystem_bytes": 3983936,
+        "boundary_decode_audits": [
+          {
+            "row_index": 0,
+            "codec": "h264_annexb",
+            "decoded_frames": 64,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40,
+              48,
+              56
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          },
+          {
+            "row_index": 11,
+            "codec": "h264_annexb",
+            "decoded_frames": 45,
+            "keyframes": [
+              0,
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "b_pictures": 0,
+            "pixel_format": "yuv420p"
+          }
+        ]
+      },
+      "shared_audit": null,
+      "sample_rows": [
+        {
+          "video_id": "bvd-000-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 414447
+        },
+        {
+          "video_id": "bvd-000-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 492692
+        },
+        {
+          "video_id": "bvd-000-c000002",
+          "encoded_frames": 42,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 337123
+        },
+        {
+          "video_id": "bvd-001-c000000",
+          "encoded_frames": 25,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 133798
+        },
+        {
+          "video_id": "bvd-002-c000000",
+          "encoded_frames": 83,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80
+          ],
+          "video_bytes": 577033
+        },
+        {
+          "video_id": "bvd-003-c000000",
+          "encoded_frames": 41,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 297001
+        },
+        {
+          "video_id": "bvd-004-c000000",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 308702
+        },
+        {
+          "video_id": "bvd-004-c000001",
+          "encoded_frames": 64,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56
+          ],
+          "video_bytes": 368422
+        },
+        {
+          "video_id": "bvd-004-c000002",
+          "encoded_frames": 67,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "video_bytes": 372852
+        },
+        {
+          "video_id": "bvd-005-c000000",
+          "encoded_frames": 31,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24
+          ],
+          "video_bytes": 220247
+        },
+        {
+          "video_id": "bvd-006-c000000",
+          "encoded_frames": 22,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16
+          ],
+          "video_bytes": 147892
+        },
+        {
+          "video_id": "bvd-007-c000000",
+          "encoded_frames": 45,
+          "width": 682,
+          "height": 384,
+          "keyframes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ],
+          "video_bytes": 300212
+        }
+      ],
+      "recipe": "fast:23",
+      "temporal_and_row_contract_equal": true
+    }
+  ],
+  "quality": {
+    "medium:23": {
+      "reference": "pre-encode RGB converted to yuv420p; Y plane only",
+      "frames": 612,
+      "luma_psnr_db": 45.165380634024245,
+      "row_luma_psnr_db": [
+        44.805034218586414,
+        43.911216188885106,
+        44.240859797465234,
+        46.170347162137304,
+        45.04165952760413,
+        44.4669610562175,
+        46.437734103945125,
+        46.32975068846703,
+        46.755465079420674,
+        44.827157330074776,
+        44.23420635812398,
+        44.90696897023113
+      ]
+    },
+    "fast:23": {
+      "reference": "pre-encode RGB converted to yuv420p; Y plane only",
+      "frames": 612,
+      "luma_psnr_db": 45.1602245741643,
+      "row_luma_psnr_db": [
+        44.78887277594567,
+        43.915079456039486,
+        44.23669629396446,
+        46.15565574054269,
+        45.02800232164538,
+        44.46184452086679,
+        46.43769181793435,
+        46.33319838492135,
+        46.749602829561894,
+        44.82794865650371,
+        44.244779237479634,
+        44.89344571644022
+      ]
+    },
+    "faster:23": {
+      "reference": "pre-encode RGB converted to yuv420p; Y plane only",
+      "frames": 612,
+      "luma_psnr_db": 45.02858035439931,
+      "row_luma_psnr_db": [
+        44.67466404862364,
+        43.781968540211835,
+        44.11076292257083,
+        46.05201071009098,
+        44.89718683977203,
+        44.29499689546763,
+        46.28093624354965,
+        46.238146992800836,
+        46.65388884658424,
+        44.635659934258605,
+        44.10629138375984,
+        44.75511575222545
+      ]
+    },
+    "veryfast:23": {
+      "reference": "pre-encode RGB converted to yuv420p; Y plane only",
+      "frames": 612,
+      "luma_psnr_db": 44.67219915166191,
+      "row_luma_psnr_db": [
+        44.31697813405094,
+        43.40066681306921,
+        43.74299887242353,
+        45.72748349831529,
+        44.62004310277205,
+        43.89102240984448,
+        46.00098613534662,
+        45.86338757498191,
+        46.20639394174109,
+        44.174854404326695,
+        43.82016906946211,
+        44.4193174624269
+      ]
+    },
+    "superfast:23": {
+      "reference": "pre-encode RGB converted to yuv420p; Y plane only",
+      "frames": 612,
+      "luma_psnr_db": 45.473956962701834,
+      "row_luma_psnr_db": [
+        45.200959704590424,
+        44.000670446057654,
+        44.367054567853934,
+        46.897297470561206,
+        45.34312034018096,
+        45.03644308801736,
+        47.23079564374977,
+        46.87876360902428,
+        46.61170878577969,
+        44.39643956883978,
+        44.704716795163435,
+        45.538236747363925
+      ]
+    },
+    "veryfast:22": {
+      "reference": "pre-encode RGB converted to yuv420p; Y plane only",
+      "frames": 612,
+      "luma_psnr_db": 45.3373898055974,
+      "row_luma_psnr_db": [
+        44.94961900182319,
+        44.060859404482045,
+        44.402290193560326,
+        46.42468701399985,
+        45.31286395420943,
+        44.61450716662003,
+        46.628524713536905,
+        46.501417338749526,
+        46.801415262392744,
+        44.83463755929078,
+        44.525715863283175,
+        45.14305539094407
+      ]
+    }
+  },
+  "median": {
+    "medium:23": {
+      "conversion_seconds": 5.12474253308028,
+      "local_end_to_end_seconds": 5.136970809660852,
+      "process_cpu_seconds": 5.54929,
+      "payload_bytes": 3964615,
+      "encode_seconds": 3.643436059355736,
+      "luma_psnr_db": 45.165380634024245
+    },
+    "fast:23": {
+      "conversion_seconds": 4.721029402688146,
+      "local_end_to_end_seconds": 4.734370270743966,
+      "process_cpu_seconds": 5.144664999999999,
+      "payload_bytes": 3970421,
+      "encode_seconds": 3.232155280187726,
+      "luma_psnr_db": 45.1602245741643
+    },
+    "faster:23": {
+      "conversion_seconds": 3.5177446575835347,
+      "local_end_to_end_seconds": 3.531926302239299,
+      "process_cpu_seconds": 3.940998000000002,
+      "payload_bytes": 3922033,
+      "encode_seconds": 2.0362204955890775,
+      "luma_psnr_db": 45.02858035439931
+    },
+    "veryfast:23": {
+      "conversion_seconds": 2.9035681383684278,
+      "local_end_to_end_seconds": 2.916693726554513,
+      "process_cpu_seconds": 3.3251010000000005,
+      "payload_bytes": 3930763,
+      "encode_seconds": 1.433516951277852,
+      "luma_psnr_db": 44.67219915166191
+    },
+    "superfast:23": {
+      "conversion_seconds": 2.616516654379666,
+      "local_end_to_end_seconds": 2.631151592358947,
+      "process_cpu_seconds": 3.039371,
+      "payload_bytes": 5404645,
+      "encode_seconds": 1.0597206307575107,
+      "luma_psnr_db": 45.473956962701834
+    },
+    "veryfast:22": {
+      "conversion_seconds": 2.9992477372288704,
+      "local_end_to_end_seconds": 3.0130528835579753,
+      "process_cpu_seconds": 3.420445000000006,
+      "payload_bytes": 4397851,
+      "encode_seconds": 1.4912954857572913,
+      "luma_psnr_db": 45.3373898055974
+    }
+  }
+}

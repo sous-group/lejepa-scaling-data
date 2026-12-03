@@ -1,0 +1,7 @@
+__pycache__/
+build/
+samples/
+results/**/*.lance/
+results/**/*.prof
+results/*.log
+results/preview-*/
