@@ -4,6 +4,8 @@ Video-to-Lance conversion tools for BVD-V-55M, Kinetics-710, PE-Video, and
 Something-Something V2 (SSv2), used in the
 [LeVJEPA scaling project](https://github.com/sous-group/lejepa-scaling).
 
+Paper: [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223).
+
 The converters write H.264 video, metadata, and indexes to Lance. Finalizers
 check the completed parts and publish catalogs and audit records. Source
 videos and converted datasets are not included.
@@ -307,3 +309,19 @@ pipelines and AMD experiments have not been rerun since cluster access ended.
 Project-owned code uses the [MIT License](LICENSE). Dependencies retain their
 upstream licenses. Obtain source datasets under their respective licenses
 and access terms.
+
+## Citation
+
+```bibtex
+@misc{liu2026scaling,
+  title   = {{Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning}},
+  author  = {Liu, Andy Zeyi and Sun, Haoran and Devre, Yagiz and Kuhn, Lukas and
+             Li, Michael and Maes, Lucas and Baker, Lucas and Balestriero, Randall and
+             Sous, John},
+  year    = {2026},
+  eprint  = {2612.06223},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url     = {https://arxiv.org/abs/2612.06223}
+}
+```
